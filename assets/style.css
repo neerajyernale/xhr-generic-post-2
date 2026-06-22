@@ -3,8 +3,6 @@
     overflow: hidden;
     white-space: nowrap;
     text-overflow: ellipsis;
-
-
 }
 .spinner {
     position: fixed;
